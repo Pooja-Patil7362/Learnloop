@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LearnLoop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>✨ LearnLoop</h1>
+    <p class="tagline">Understand anything with simple analogies</p>
+
+    <!-- Explain Section -->
+    <div class="card">
+      <h2>📘 Explain Topic</h2>
+      <input type="text" id="topic" placeholder="Enter topic...">
+      <button onclick="getExplanation()">Explain</button>
+      <div id="output" class="output"></div>
+    </div>
+
+    <!-- Doubt Section -->
+    <div class="card">
+      <h2>❓ Ask Doubt</h2>
+      <input type="text" id="doubt" placeholder="Ask your doubt...">
+      <button onclick="solveDoubt()">Solve</button>
+      <div id="doubtOutput" class="output"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
